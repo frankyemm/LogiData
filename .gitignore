@@ -1,0 +1,16 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+crash.log
+keys.txt
+terraform.tfvars
+.venv
+bases_proyecto.md
+airflow/logs
+airflow/airflow.db
+airflow/simple_auth_manager_passwords.json.generated
+airflow/airflow.cfg
+*__pycache__*
+.terraform.lock.hcl
+lambda_iot.zip
